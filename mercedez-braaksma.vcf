@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Braaksma;Mercedez;;;
+FN:Mercedez Braaksma
+ORG:Morgans Financial Limited;Milton
+TITLE:Client Service Manager
+TEL;TYPE=CELL:+61494324812
+EMAIL;TYPE=WORK:mercedez.braaksma@morgans.com.au
+URL;TYPE=WORK:https://www.linkedin.com/in/mercedez-braaksma-bb55a0271
+item1.URL:https://morgans.com.au/branch/milton#contact
+item1.X-ABLabel:Book an appointment
+ADR;TYPE=WORK:;;Level 4\, 40 McDougall St;Milton;QLD;4064;Australia
+NOTE:Client Service Manager, Morgans Milton. Book an appointment: morgans.com.au/branch/milton
+END:VCARD
